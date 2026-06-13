@@ -55,6 +55,30 @@ class PredictionResponse(BaseModel):
     player2_win_prob: float
 
 
+class PlayerCard(BaseModel):
+    """Lightweight player info for the UI gallery."""
+    id: int
+    name: str
+    country: str
+    slug: str
+    photo: str
+    atp_rank: int
+
+
+class MatchByPlayersRequest(BaseModel):
+    player1_id: int
+    player2_id: int
+
+
+class MatchPredictionResponse(BaseModel):
+    player1: PlayerCard
+    player2: PlayerCard
+    predicted_winner: int
+    win_probability: float
+    player1_win_prob: float
+    player2_win_prob: float
+
+
 class HistoryItem(BaseModel):
     id: int
     timestamp: datetime

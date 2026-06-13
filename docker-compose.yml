@@ -27,5 +27,18 @@ services:
       db:
         condition: service_healthy
 
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # Baked into the static bundle. The browser (on the host) reaches the
+        # backend via the published port, so localhost:8000 is correct here.
+        VITE_API_URL: http://localhost:8000
+    container_name: tennis_frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - app
+
 volumes:
   postgres_data:

@@ -1,5 +1,8 @@
+import os
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from contextlib import asynccontextmanager
 
 from app.db.database import engine, Base
@@ -23,6 +26,21 @@ app = FastAPI(
     version="1.0.0",
     lifespan=lifespan
 )
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=settings.cors_origins_list,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+# Serve player portrait photos (drop files into this folder as <slug>.jpg)
+_photos_dir = os.path.join(
+    os.path.dirname(__file__), "modules", "prediction", "data", "photos"
+)
+os.makedirs(_photos_dir, exist_ok=True)
+app.mount("/static/players", StaticFiles(directory=_photos_dir), name="player-photos")
 
 
 @app.exception_handler(Exception)
