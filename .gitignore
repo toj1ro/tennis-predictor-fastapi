@@ -6,8 +6,8 @@ __pycache__/
 *.db
 
 # Env / secrets (keep *.example and .env.docker for the dev compose)
-/.env
-/.env.prod
+.env
+.env.prod
 
 # IDE
 .idea/
