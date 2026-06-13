@@ -76,7 +76,7 @@ export default function App() {
           <h1>🎾 Wimbledon 2026 — Match Predictor</h1>
           <p className="sub">
             Drag two players onto the grass court to see the predicted outcome.
-            ATP men · model & stats as of the 2024 ATP dataset.
+            ATP men · stats through the 2026 ATP season.
           </p>
         </header>
 

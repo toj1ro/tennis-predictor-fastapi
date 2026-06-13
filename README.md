@@ -91,7 +91,9 @@ venv/Scripts/python.exe scripts/build_players_json.py
 ```
 
 Список участников и пути к данным настраиваются в начале `scripts/build_players_json.py`
-(`ROSTER`, `ATP_GLOB`). Модель — только ATP (мужчины); статистика по состоянию на датасет 2024.
+(`ROSTER`, `ATP_GLOB`). Модель — только ATP (мужчины); статистика по матчам ATP вплоть до
+сезона 2026 (данные Jeff Sackmann; чтобы обновить — докиньте свежие `atp_matches_*.csv` и
+перезапустите скрипт).
 
 ### Новые эндпоинты
 
