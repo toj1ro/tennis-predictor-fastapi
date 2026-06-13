@@ -21,6 +21,16 @@ if ! command -v docker >/dev/null 2>&1; then
 fi
 systemctl enable --now docker >/dev/null 2>&1 || true
 
+echo "==> Configuring registry mirror (avoid Docker Hub anon pull rate limit) ..."
+mkdir -p /etc/docker
+if ! grep -qs registry-mirrors /etc/docker/daemon.json 2>/dev/null; then
+  cat > /etc/docker/daemon.json <<'JSON'
+{ "registry-mirrors": ["https://mirror.gcr.io"] }
+JSON
+  systemctl restart docker
+  sleep 2
+fi
+
 echo "==> Ensuring swap (frontend build needs memory) ..."
 if [ "$(free -m | awk '/^Swap:/{print $2}')" = "0" ]; then
   fallocate -l 2G /swapfile 2>/dev/null || dd if=/dev/zero of=/swapfile bs=1M count=2048
