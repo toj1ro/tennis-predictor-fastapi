@@ -85,13 +85,18 @@ async def predict_by_players(
 
     try:
         match_input = players.build_match_input(req.player1_id, req.player2_id)
+        match_input_swapped = players.build_match_input(req.player2_id, req.player1_id)
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
 
     history_record = RequestHistory(request_json=match_input.model_dump_json())
     try:
-        features = match_input.to_feature_array()
-        predicted_winner, win_prob, p1_prob, p2_prob = service.predict(features)
+        # Symmetric prediction: average both player orderings so the favorite
+        # doesn't depend on which slot a player is dropped into.
+        predicted_winner, win_prob, p1_prob, p2_prob = service.predict_symmetric(
+            match_input.to_feature_array(),
+            match_input_swapped.to_feature_array(),
+        )
         processing_time = (time.time() - start_time) * 1000
 
         history_record.predicted_winner = predicted_winner
