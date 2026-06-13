@@ -1,0 +1,66 @@
+# Production stack: db + app + frontend behind a Caddy reverse proxy with
+# automatic HTTPS. Only Caddy is exposed (ports 80/443); db/app/frontend stay
+# on the internal Docker network.
+#
+# Usage on the server:
+#   cp .env.prod.example .env.prod   # then fill in DOMAIN, ACME_EMAIL, secrets
+#   docker compose -f docker-compose.prod.yml up -d --build
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: tennis_db
+    env_file:
+      - .env.prod
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  app:
+    build: .
+    container_name: tennis_app
+    env_file:
+      - .env.prod
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # Same-origin API path behind Caddy — no CORS, no hardcoded host.
+        VITE_API_URL: /api
+    container_name: tennis_frontend
+    depends_on:
+      - app
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: tennis_caddy
+    env_file:
+      - .env.prod
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+      - frontend
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  caddy_data:
+  caddy_config:

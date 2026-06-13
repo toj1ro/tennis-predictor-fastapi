@@ -88,7 +88,8 @@ header h1 { margin: 0 0 4px; font-size: 1.9rem; }
 
 /* ---------- Photos ---------- */
 .photo {
-  width: 84px; height: 84px; object-fit: cover; border-radius: 50%;
+  width: 84px; height: 84px; object-fit: cover; object-position: 50% 20%;
+  border-radius: 50%;
   background: #0b1120; border: 2px solid rgba(255,255,255,.25);
 }
 .photo.placeholder {

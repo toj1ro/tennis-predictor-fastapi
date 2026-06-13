@@ -1,0 +1,2486 @@
+{
+  "104792:104925": {
+    "wins_low": 0,
+    "wins_high": 18,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "104792:105777": {
+    "wins_low": 4,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "104925:105777": {
+    "wins_low": 12,
+    "wins_high": 1,
+    "grass_low": 2,
+    "grass_high": 0
+  },
+  "100644:105777": {
+    "wins_low": 7,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:104792": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:126207": {
+    "wins_low": 7,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:126094": {
+    "wins_low": 7,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:126203": {
+    "wins_low": 5,
+    "wins_high": 7,
+    "grass_low": 2,
+    "grass_high": 1
+  },
+  "105777:133430": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:111575": {
+    "wins_low": 4,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:106421": {
+    "wins_low": 7,
+    "wins_high": 12,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:126207": {
+    "wins_low": 8,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "104925:106421": {
+    "wins_low": 10,
+    "wins_high": 5,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "100644:104925": {
+    "wins_low": 3,
+    "wins_high": 8,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:111575": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:126094": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 1
+  },
+  "105777:106421": {
+    "wins_low": 3,
+    "wins_high": 8,
+    "grass_low": 1,
+    "grass_high": 1
+  },
+  "104792:111815": {
+    "wins_low": 4,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126205:134770": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:111442": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:133430": {
+    "wins_low": 5,
+    "wins_high": 3,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "106421:133430": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:126094": {
+    "wins_low": 4,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:126774": {
+    "wins_low": 1,
+    "wins_high": 8,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:133430": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:111575": {
+    "wins_low": 5,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:133430": {
+    "wins_low": 2,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:200282": {
+    "wins_low": 8,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:134770": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:200624": {
+    "wins_low": 3,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126203:133430": {
+    "wins_low": 4,
+    "wins_high": 5,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:133430": {
+    "wins_low": 2,
+    "wins_high": 5,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "106421:126610": {
+    "wins_low": 3,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:126203": {
+    "wins_low": 4,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:126774": {
+    "wins_low": 10,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:126610": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:126610": {
+    "wins_low": 4,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "111442:134770": {
+    "wins_low": 4,
+    "wins_high": 3,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "111575:126207": {
+    "wins_low": 3,
+    "wins_high": 0,
+    "grass_low": 2,
+    "grass_high": 0
+  },
+  "104925:111575": {
+    "wins_low": 9,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126094:200000": {
+    "wins_low": 5,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "128034:200282": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:126610": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:126205": {
+    "wins_low": 5,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:128034": {
+    "wins_low": 3,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:200282": {
+    "wins_low": 3,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:126774": {
+    "wins_low": 6,
+    "wins_high": 10,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:200000": {
+    "wins_low": 7,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:126774": {
+    "wins_low": 12,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:126207": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "106421:200282": {
+    "wins_low": 6,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:200000": {
+    "wins_low": 3,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:111815": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126207:200282": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:133430": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126774:200282": {
+    "wins_low": 11,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:126774": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:200282": {
+    "wins_low": 5,
+    "wins_high": 5,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126774:128034": {
+    "wins_low": 7,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:126774": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126094:126774": {
+    "wins_low": 5,
+    "wins_high": 6,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:200282": {
+    "wins_low": 1,
+    "wins_high": 5,
+    "grass_low": 1,
+    "grass_high": 1
+  },
+  "111815:126203": {
+    "wins_low": 5,
+    "wins_high": 7,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:133430": {
+    "wins_low": 8,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "104792:126203": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:126774": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:106421": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:126610": {
+    "wins_low": 1,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 2
+  },
+  "100644:111815": {
+    "wins_low": 6,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "111442:126207": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "128034:133430": {
+    "wins_low": 5,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:200000": {
+    "wins_low": 6,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "111815:200000": {
+    "wins_low": 1,
+    "wins_high": 5,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "128034:200000": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 1,
+    "grass_high": 1
+  },
+  "105777:111442": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:128034": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "134770:200000": {
+    "wins_low": 3,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:126203": {
+    "wins_low": 10,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:200000": {
+    "wins_low": 6,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "105777:126610": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:128034": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "105777:126203": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:206173": {
+    "wins_low": 6,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:200005": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111815:200005": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:128034": {
+    "wins_low": 7,
+    "wins_high": 0,
+    "grass_low": 2,
+    "grass_high": 0
+  },
+  "126610:134770": {
+    "wins_low": 3,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:126205": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126610:200000": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 2,
+    "grass_high": 0
+  },
+  "105777:200000": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126203:128034": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "104792:200005": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "200000:200005": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 2
+  },
+  "104925:200005": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126094:134770": {
+    "wins_low": 5,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:126774": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "106421:126207": {
+    "wins_low": 5,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:126774": {
+    "wins_low": 0,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:128034": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:200000": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "106421:126094": {
+    "wins_low": 7,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:126207": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:126610": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:133430": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:200282": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:126610": {
+    "wins_low": 0,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:111815": {
+    "wins_low": 3,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:126203": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:206173": {
+    "wins_low": 1,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:206173": {
+    "wins_low": 1,
+    "wins_high": 5,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:128034": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:126774": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:200005": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:126610": {
+    "wins_low": 4,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126203:126610": {
+    "wins_low": 4,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:200282": {
+    "wins_low": 0,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:133430": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "200282:206173": {
+    "wins_low": 0,
+    "wins_high": 9,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "134770:200282": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:200005": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200005:206173": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:134770": {
+    "wins_low": 3,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "134770:200005": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "105777:126205": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:200000": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:126207": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:206173": {
+    "wins_low": 7,
+    "wins_high": 8,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126203:200005": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:126205": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:207518": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126214:134770": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:200624": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:206173": {
+    "wins_low": 1,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:200005": {
+    "wins_low": 3,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:200282": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:134770": {
+    "wins_low": 5,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:206173": {
+    "wins_low": 1,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:128034": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:134770": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:200005": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:207830": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:126774": {
+    "wins_low": 2,
+    "wins_high": 6,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:206173": {
+    "wins_low": 4,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111815:126094": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:200005": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126094:206173": {
+    "wins_low": 3,
+    "wins_high": 6,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:111575": {
+    "wins_low": 4,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "134770:206173": {
+    "wins_low": 0,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:200005": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200005:200282": {
+    "wins_low": 2,
+    "wins_high": 5,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "206173:207733": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "111815:207733": {
+    "wins_low": 3,
+    "wins_high": 0,
+    "grass_low": 2,
+    "grass_high": 0
+  },
+  "111815:133430": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126610:200282": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 2,
+    "grass_high": 0
+  },
+  "111815:126610": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "134770:208029": {
+    "wins_low": 6,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:134770": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:207518": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:207989": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "100644:207989": {
+    "wins_low": 6,
+    "wins_high": 5,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "206173:207989": {
+    "wins_low": 4,
+    "wins_high": 6,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126205:128034": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:200624": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:134770": {
+    "wins_low": 4,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:111815": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126094:200624": {
+    "wins_low": 4,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "128034:206173": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126214:126610": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:206173": {
+    "wins_low": 1,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111815:126205": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "105777:128034": {
+    "wins_low": 6,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:111815": {
+    "wins_low": 4,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:206173": {
+    "wins_low": 4,
+    "wins_high": 4,
+    "grass_low": 2,
+    "grass_high": 0
+  },
+  "128034:207518": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 2,
+    "grass_high": 0
+  },
+  "200624:206173": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:134770": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:128034": {
+    "wins_low": 3,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 2
+  },
+  "126774:200624": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:200282": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:126094": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:207989": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "200000:207518": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:126205": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:133430": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126205:200624": {
+    "wins_low": 2,
+    "wins_high": 4,
+    "grass_low": 1,
+    "grass_high": 1
+  },
+  "111815:126207": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111815:200624": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "128034:200624": {
+    "wins_low": 4,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:126094": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "100644:200005": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "200005:200624": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "111815:134770": {
+    "wins_low": 1,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:126094": {
+    "wins_low": 5,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "104925:111815": {
+    "wins_low": 4,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126207:207518": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "200000:200624": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:207518": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:207518": {
+    "wins_low": 5,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:126205": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:207518": {
+    "wins_low": 7,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "104925:207733": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "200282:200624": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 1
+  },
+  "106421:207989": {
+    "wins_low": 2,
+    "wins_high": 6,
+    "grass_low": 1,
+    "grass_high": 2
+  },
+  "111575:200624": {
+    "wins_low": 3,
+    "wins_high": 3,
+    "grass_low": 1,
+    "grass_high": 1
+  },
+  "104925:208029": {
+    "wins_low": 4,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "111815:207989": {
+    "wins_low": 2,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:126207": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:207989": {
+    "wins_low": 0,
+    "wins_high": 6,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:200000": {
+    "wins_low": 0,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200000:207989": {
+    "wins_low": 2,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:206173": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:126207": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:207830": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "206173:207518": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200624:207518": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111815:126774": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207989:208029": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "200624:207989": {
+    "wins_low": 1,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "134770:207989": {
+    "wins_low": 1,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:134770": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:200000": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:111575": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:126205": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126214:207989": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200282:207518": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126205:126610": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "104792:207989": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:200282": {
+    "wins_low": 0,
+    "wins_high": 5,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "106421:207830": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:208029": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200005:208029": {
+    "wins_low": 0,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "128034:207989": {
+    "wins_low": 0,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:126205": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:126214": {
+    "wins_low": 3,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126203:200624": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200282:207989": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "111815:200282": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:208029": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:207989": {
+    "wins_low": 4,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 2
+  },
+  "200000:206173": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:207518": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:207733": {
+    "wins_low": 3,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:206173": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "104925:200000": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111815:208029": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:208029": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:207989": {
+    "wins_low": 0,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "128034:134770": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:208029": {
+    "wins_low": 0,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:126214": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "128034:200005": {
+    "wins_low": 3,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126203:207733": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126203:207518": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 1,
+    "grass_high": 1
+  },
+  "200282:207733": {
+    "wins_low": 4,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "207518:207989": {
+    "wins_low": 1,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:200624": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "104792:207733": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:207733": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:207989": {
+    "wins_low": 2,
+    "wins_high": 4,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "106421:126203": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111815:210097": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "134770:210097": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200000:200282": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200000:207733": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:207733": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "206173:208029": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:207518": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "200282:208029": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "128034:207733": {
+    "wins_low": 4,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200000:208029": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207733:207989": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "105777:207989": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126094:208029": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "134770:207518": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "128034:208029": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:207733": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "207518:207733": {
+    "wins_low": 0,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:134770": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:207830": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:200624": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:207733": {
+    "wins_low": 2,
+    "wins_high": 3,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "134770:207830": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:200282": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:210097": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:126205": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "206173:209950": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "208029:210097": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:207830": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:200000": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:126214": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:126214": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:210097": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:111442": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:207989": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:208029": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:208029": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:210097": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111815:207518": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:207925": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "208029:209950": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207925:207989": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:207989": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207518:208029": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "207518:210097": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "111815:207830": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "104925:111442": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "105777:208029": {
+    "wins_low": 2,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "100644:209950": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "134770:209950": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:126203": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "106421:207518": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207989:210097": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:206173": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "111442:207989": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:200005": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:210097": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200005:209950": {
+    "wins_low": 3,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126203:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:210097": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:210097": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:207518": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200624:210097": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "206173:210097": {
+    "wins_low": 4,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126205:209950": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:210097": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:209950": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:207830": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:209950": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:207989": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207925:209950": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:207830": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:209950": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:207518": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126214:209950": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:210150": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "128034:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:207830": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200282:207925": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:207925": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "128034:207830": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207518:207830": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:207925": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:210150": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:210150": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126774:207925": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200000:207925": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "133430:207518": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "210097:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "206173:207830": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:126214": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111815:207925": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:207830": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207518:209950": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200282:209950": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "111575:207925": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200000:210150": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:210150": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207830:210097": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126214:207925": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "100644:126214": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:126214": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200624:207925": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:207733": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "134770:207925": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207925:210097": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207733:207830": {
+    "wins_low": 2,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200000:210097": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207925:208029": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:207733": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "128034:207925": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "207830:209950": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126205:207518": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "126205:126214": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "111442:208029": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "104792:126214": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "126214:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 1,
+    "grass_high": 0
+  },
+  "128034:209950": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "133430:210097": {
+    "wins_low": 0,
+    "wins_high": 3,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "200005:207989": {
+    "wins_low": 1,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 1
+  },
+  "207518:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:200624": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:207830": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:200624": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126214:206173": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:207733": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126207:208029": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "100644:210097": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207733:208029": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104792:208029": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:200005": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:207925": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200624:207830": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111442:128034": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:207925": {
+    "wins_low": 2,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "106421:210097": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200005:207830": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "209950:210097": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200005:207733": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126205:207830": {
+    "wins_low": 0,
+    "wins_high": 2,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126610:209950": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126203:209950": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126214:208029": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "207830:207989": {
+    "wins_low": 1,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "104925:207925": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:210097": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126094:126214": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "200282:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "105777:207830": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "111575:200005": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "126214:126774": {
+    "wins_low": 0,
+    "wins_high": 1,
+    "grass_low": 0,
+    "grass_high": 0
+  },
+  "209950:210150": {
+    "wins_low": 1,
+    "wins_high": 0,
+    "grass_low": 0,
+    "grass_high": 0
+  }
+}

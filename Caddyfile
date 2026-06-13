@@ -1,0 +1,22 @@
+# Reverse proxy + automatic HTTPS (Let's Encrypt) for the public deployment.
+# One domain: frontend at /, backend API under /api/*.
+{
+	email {$ACME_EMAIL}
+}
+
+{$DOMAIN} {
+	encode gzip
+
+	# API: strip the /api prefix and forward to the FastAPI app.
+	#   /api/players          -> app:8000/players
+	#   /api/predict/match    -> app:8000/predict/match
+	#   /api/static/players/.. -> app:8000/static/players/..
+	handle_path /api/* {
+		reverse_proxy app:8000
+	}
+
+	# Everything else: the React SPA served by nginx.
+	handle {
+		reverse_proxy frontend:80
+	}
+}

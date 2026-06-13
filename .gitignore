@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+
+# Env / secrets (keep *.example and .env.docker for the dev compose)
+/.env
+/.env.prod
+
+# IDE
+.idea/
+.vscode/
+
+# Node / frontend build
+node_modules/
+dist/
+*.local
+
+# Stray screenshots / scratch
+img.png
+img_*.png
