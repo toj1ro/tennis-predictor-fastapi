@@ -226,7 +226,8 @@ def main() -> None:
             rec[field] = round(float(career.at[pid, raw]), 4)
         players.append(rec)
 
-    players.sort(key=lambda p: p["atp_rank"])
+    # order by ATP rank; break ties by Elo (stronger first)
+    players.sort(key=lambda p: (p["atp_rank"], -p["elo"]))
 
     # pairwise head-to-head among roster (sorted-id keys)
     print("[build] computing head-to-head ...")
